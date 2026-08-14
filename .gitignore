@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Secrete si config local
+.env
+.env.local
+*.pem
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Sistem
+.DS_Store
+Thumbs.db
+
+# Date locale
+*.sqlite3
+data/
